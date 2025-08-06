@@ -56,7 +56,7 @@ fun HomeScreen(viewModel: ProductViewModel, navController: NavController) {
 fun ProductItem(product: Product, onClick: () -> Unit) {
     Card (
         modifier = Modifier
-            .padding(8.dp)
+            .padding(9.dp)
             .fillMaxWidth()
             .clickable { onClick() },
 
